@@ -1,0 +1,2 @@
+import { DemoModule } from "@/components/shared/demo-module";
+export default function Page() { return <DemoModule title="Safety & Trust" description="Understand the safety controls available in this demonstration. They do not provide emergency dispatch or verified identity checks." items={["Privacy-aware profiles", "Trusted contacts", "Manual check-ins", "Report a concern", "Community guidelines"]} />; }

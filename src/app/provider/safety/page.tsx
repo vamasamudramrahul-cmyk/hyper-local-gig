@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { SafetyDemo } from "@/components/simulation/safety";
+export default function Page() { return <><SafetyDemo kind="report" /><div className="mx-auto max-w-6xl px-4 pb-8"><nav className="flex flex-wrap gap-3 text-sm"><Link className="underline" href="/safety/contacts">Trusted contacts</Link><Link className="underline" href="/safety/checkins">Manual check-ins</Link><Link className="underline" href="/safety/incidents">Incident reporting</Link><Link className="underline" href="/safety/guidelines">Safety guidelines</Link><Link className="underline" href="/safety/history">Safety history</Link></nav></div></>; }
